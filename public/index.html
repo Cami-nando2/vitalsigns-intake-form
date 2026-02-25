@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset="UTF-8">
+    <title>VitalSigns</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vend+Sans:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="form-title">
+        <h1>Vital Signs</h1>
+        <p>Patient Registration System</p>
+    </header>
+
+    <main>
+        <section>
+            <form>
+                <label for = "fullname"> Full name:  </label>
+                <input type = "text" id = "fullname" name =  "fullname" class="form-input" required placeholder = "Enter your full name">
+
+                <label for = "email"> E-mail:  </label>
+                <input type = "email" id = "email" name =  "email" class="form-input" required>
+
+                <label for = "password"> Password:  </label>
+                <input type = "password" id = "password" name = "password" minlength="8" class="form-input" required> 
+
+                <label for = "dob"> Date of birth:  </label>
+                <input type = "date" id = "dob" name = "dob" class="form-input" required>
+
+                <label for = "height"> Height (cm):  </label>
+                <input type = "number" id = "height" name = "height" min = "30" max="250" class="form-input">
+
+                <div class="gender-group">
+                    <label class="form-label"> <strong>Gender:</strong></label>
+                    <label><input type="radio" name="gender" value="Male" class="form-radio"> Male</label>
+                    <label><input type="radio" name="gender" value="Female" class="form-radio"> Female</label>
+                    <label><input type="radio" name="gender" value="Other" class="form-radio"> Other</label>
+                </div><!--type radio crea un boton circular que se puede seleccionar -->
+                 
+                <label for = "bloodtype"> Blood type: </label>
+                <select id ="bloodtype" name = "bloodtype" class="form-input"> 
+                    <option value = "A+"> A+ </option>
+                    <option value = "A-"> A- </option>
+                    <option value = "B+"> B+ </option>
+                    <option value = "B+"> B- </option>
+                    <option value = "O+"> O+ </option>
+                    <option value = "O+"> O- </option>
+                    <option value = "AB+"> AB+ </option>
+                    <option value = "AB-"> AB- </option>
+                </select> <!-- select crea un menu desplegable y option son las opciones de dicho menu -->
+
+                <label for = "history"> Medical history: </label>
+                <textarea id = "history" name = "history" class="form-input" placeholder="e.g., allergies"> </textarea> <!-- text area tiene varias lineas. Bueno para descripciones largas.-->
+
+                <div class="terms">
+                    <label><input type="checkbox" name="terms" class="form-checkbox"> I accept the terms and conditions</label>
+                </div>
+
+                <button type = "submit"> Submit </button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p class="form-foot">&copy; VitalSigns</p>
+    </footer>
+
+    <script src="app.js"></script>
+
+ </body>
+</html>

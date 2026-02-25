@@ -1,0 +1,94 @@
+/*Base global*/
+body {
+  margin: 0; /*quitamos márgenes*/
+  padding: 0; /*quitamos relleno*/
+  font-family: 'Vend Sans', sans-serif; /*tipografía*/
+  background-color: #F7F9FA; /*gris claro*/
+  color: #2c3e50; /*texto gris oscuro*/
+  background-image: url('...'); /*imagen de fondo*/
+  background-repeat: no-repeat; /*no se repite*/
+  background-position: center; /*centrada*/
+  background-size: 1350px; /*tamaño fijo*/
+}
+
+/*layout del formulario*/
+form {
+  max-width: 400px; /*ancho máximo*/
+  margin: 40px auto; /*centrado*/
+  padding: 30px; /*espacio interno*/
+  background: rgba(255, 255, 255, 0.94); /*fondo blanco*/
+  border: 2px solid #A7C7E7; /*borde pastel*/
+  border-radius: 12px; /*esquinas redondeadas*/
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /*sombra suave*/
+}
+
+/* Campos*/
+.form-input, select, textarea {
+  display: block; /*cada campo en línea propia*/
+  width: 98%; /*casi todo el ancho*/
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc; /*borde gris*/
+  border-radius: 6px; /*esquinas suaves*/
+  font-size: 14px;
+  background-color: #fafafa; /*fondo suave*/
+  transition: all 0.3s ease; /*animación*/
+}
+.form-input:focus, select:focus, textarea:focus {
+  border-color: #A7C7E7; /*azul pastel*/
+  outline: none;
+  background-color: #fff;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 15px;
+  text-align: left;
+  font-weight: bold;
+  color: #555; /*gris medio*/
+}
+
+/* Boton */
+button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #A7C7E7; /*azul pastel */
+  color: #2c3e50; /*texto gris */
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover { background: #B2E2BF; /* verde menta */ }
+
+/* Mensajes */
+.success-message { color: #2ecc71; } /* verde éxito */
+.error-message { color: #e74c3c; } /* rojo error */
+
+/* Título */
+.form-title {
+  text-align: center;
+  color: #A7C7E7;
+  margin-bottom: 20px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.94);
+  border: 2px solid #A7C7E7;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 10px 30px;
+  font-size: large;
+}
+
+/* Footer */
+.form-foot { text-align: center; color: #A7C7E7; margin-bottom: 20px; }
+
+/* Radios y checkboxes */
+.form-radio { vertical-align: middle; margin-right: 6px; }
+.gender-group { margin-top: 15px; }
+.gender-group label { font-weight: normal; margin-right: 15px; }
+.form-checkbox { vertical-align: middle; margin-right: 6px; }
+.terms { margin-top: 15px; }
